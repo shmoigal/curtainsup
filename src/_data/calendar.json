@@ -2,14 +2,17 @@
   "year": "2026/2027",
   "days": ["Monday", "Tuesday", "Wednesday"],
   "rows": [
-    { "month": "September 2026", "dates": ["7th", "8th", "9th"], "note": "Start of Term 1." },
-    { "month": "October", "dates": ["26th", "27th", "28th"], "note": "Mid-term break. No Classes" },
-    { "month": "December", "dates": ["7th", "8th", "9th"], "note": "End of Term 1. Last class before Xmas." },
-    { "month": "January 2027", "dates": ["11th", "12th", "13th"], "note": "Start of Term 2 (provisional)" }
+    { "month": "January 2027", "dates": ["11th", "12th", "13th"], "note": "Start of Term 2" },
+    { "month": "January", "dates": ["25th", "26th", "27th"], "note": "No classes" },
+    { "month": "February", "dates": ["1st", "", ""], "note": "Bank Holiday. No Monday Classes" },
+    { "month": "March", "dates": ["", "17th", ""], "note": "St. Patrick's Day. No Wednesday Classes" },
+    { "month": "March", "dates": ["22nd", "23rd", "24th"], "note": "Easter break. No classes" },
+    { "month": "March", "dates": ["29th", "30th", "31st"], "note": "Easter break. No classes" },
+    { "month": "May", "dates": ["3rd", "", ""], "note": "Bank Holiday. No Monday Classes" }
   ],
   "firhouse": {
-    "heading": "Firhouse ETNS, Term 1:",
-    "dates": "Tuesdays, 8th September – 20th October",
+    "heading": "Firhouse ETNS, Term 3:",
+    "dates": "Tuesdays, 12th January – 9th February",
     "note": "See FETNS Afterschool activity timetable."
   }
 }

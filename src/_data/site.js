@@ -11,7 +11,7 @@ export default {
   bookingUrl: "https://bookinghawk.com/events-overview/curtains-up-drama-school/893",
   // Pink box on the home page; remove the block (set to null) to hide it.
   announcement: {
-    title: "New Term starting from 7th September 2026",
+    title: "New Term starting from 11th January 2027",
     text: "Limited spaces available",
     linkText: "Click here to book online",
     url: "https://bookinghawk.com/events-overview/curtains-up-drama-school/893",

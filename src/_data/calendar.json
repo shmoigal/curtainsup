@@ -5,7 +5,7 @@
     { "month": "January 2027", "dates": ["11th", "12th", "13th"], "note": "Start of Term 2" },
     { "month": "January", "dates": ["25th", "26th", "27th"], "note": "No classes" },
     { "month": "February", "dates": ["1st", "", ""], "note": "Bank Holiday. No Monday Classes" },
-    { "month": "March", "dates": ["", "17th", ""], "note": "St. Patrick's Day. No Wednesday Classes" },
+    { "month": "March", "dates": ["", "", "17th"], "note": "St. Patrick's Day. No Wednesday Classes" },
     { "month": "March", "dates": ["22nd", "23rd", "24th"], "note": "Easter break. No classes" },
     { "month": "March", "dates": ["29th", "30th", "31st"], "note": "Easter break. No classes" },
     { "month": "May", "dates": ["3rd", "", ""], "note": "Bank Holiday. No Monday Classes" }
